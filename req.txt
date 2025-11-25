@@ -1,1 +1,30 @@
-hi
+Here's a unique and innovative **feature** and **epic** for your developer-themed dating app interface, along with all related **user stories**, tailored to your design vision:
+
+---
+
+## 💡 Feature: **Code-Snippet Messaging with Live Preview**
+
+A messaging enhancement that allows users to send, preview, and react to code snippets directly in chat — complete with syntax highlighting, language detection, and real-time rendering for supported languages (e.g., HTML/CSS/JS).
+
+---
+
+## 🚀 Epic: **Dev-Enhanced Messaging Experience**
+
+This epic focuses on making the chat interface feel like a hybrid between a code editor and a dating app, blending developer culture with emotional expression.
+
+### 🧩 User Stories
+
+| ID | As a... | I want to... | So that... |
+|----|---------|--------------|------------|
+| 1 | Developer user | Send code snippets with syntax highlighting | I can share my favorite snippets or jokes in a readable format |
+| 2 | Developer user | Preview HTML/CSS/JS snippets live in chat | I can impress matches with interactive mini-projects |
+| 3 | Developer user | React to code snippets with dev-themed emojis (e.g., `🔥`, `💻`, `🐛`) | I can express appreciation or humor in a developer way |
+| 4 | Developer user | Choose a language when pasting code | I ensure proper formatting and syntax highlighting |
+| 5 | Developer user | Tap a snippet to expand it into a fullscreen editor-style view | I can explore or copy the code easily |
+| 6 | Developer user | See a tooltip suggesting icebreaker snippets (e.g., “Show your favorite one-liner”) | I can start conversations with clever dev humor |
+| 7 | Developer user | Receive animated reactions below code (e.g., terminal-style typing effect) | It feels like a playful, dev-native interaction |
+| 8 | Developer user | Toggle between light/dark syntax themes for code blocks | I can personalize my viewing experience like in my IDE |
+
+---
+
+This feature and epic elevate the messaging experience beyond emojis and text, turning it into a playful, expressive, and technically rich environment — perfect for developer dating. Want help wireframing this or naming the feature with a clever dev pun?
